@@ -1,14 +1,14 @@
 # Paper trading — BIST 30 long meta-labeling overlay
 
-Son işlem günü: **2026-12-07** · başlangıç 2026-09-25 · sanal sermaye 1,000,000 TL · komisyon 10 bps + kayma 5 bps / yön
+Son işlem günü: **2026-12-09** · başlangıç 2026-09-25 · sanal sermaye 1,000,000 TL · komisyon 10 bps + kayma 5 bps / yön
 
 | Portföy | Değer (TL) | Getiri | Sharpe (≥20 gün) | Max DD |
 |---|---|---|---|---|
-| Sistem | 917,785 | -8.22% | -3.12 | -9.1% |
-| Buy&Hold (eşit ağırlık) | 857,588 | -14.24% | -2.60 | -17.0% |
-| XU030 endeksi | 843,218 | -15.68% | -2.91 | -16.2% |
+| Sistem | 903,972 | -9.60% | -3.53 | -9.6% |
+| Buy&Hold (eşit ağırlık) | 833,405 | -16.66% | -2.99 | -17.0% |
+| XU030 endeksi | 854,474 | -14.55% | -2.59 | -16.2% |
 
-Sistemin yatırım oranı: 52% · nakit 444,059 TL · 51 gün
+Sistemin yatırım oranı: 51% · nakit 444,059 TL · 53 gün
 
 ## Bugünkü kararlar
 
